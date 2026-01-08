@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.3
+tensorflow>=2.15
+dash>=2.15
+plotly>=5.18
+PyQt6>=6.6
